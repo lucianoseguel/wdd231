@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mendoza Chamber of commerce</title>
+    <title>Join - Mendoza Chamber of commerce</title>
 
     <!-- --------------
     Meta links en el head 
@@ -33,15 +33,16 @@
     <link rel="shortcut icon" href="images/mendoza-logo.png" type="image/png">
 
     <script src="scripts/menu.js" defer></script>
-    <script src="scripts/directory.js" defer></script>
-    <script type="module" src="scripts/weather.js"></script>
+    <script type="module" src="scripts/join.js" defer></script>
+    <!--  <script src="scripts/directory.js" defer></script>
+    <script type="module" src="scripts/weather.js"></script> -->
 
 </head>
 
 <body>
     <header>
         <img src="images/mendoza-logo.png" alt="Site Logo" width="50" height="50">
-        <span>Join - Mendoza Chamber of Commerce</span>
+        <span>Mendoza Chamber of Commerce</span>
         <a href="#" id="menu"></a>
         <nav class="navigation">
 
@@ -54,26 +55,35 @@
         </nav>
     </header>
 
-    <main>
+    <main id="join-main">
         <h1 id="join-h1">JOIN</h1>
         <section id="form-section">
-
-            <form action="thankyou.html" method="get">
+            <h2>Join</h2>
+            <form action="thankyou.html" method="get" id="main-form">
                 <fieldset>
                     <legend>Personal Information</legend>
                     <div>
-                        <label for="firstname">First Name</label>
-                        <input type="text" name="firstname" id="name" placeholder="John">
+                        <label for="firstname">First Name *</label>
+                        <input type="text" name="firstname" id="name" placeholder="John" autocomplete="given-name"
+                            required>
                     </div>
                     <div>
-                        <label for="lastname">Last Name</label>
-                        <input type="text" name="lastname" id="lastname">
+                        <label for="lastname">Last Name *</label>
+                        <input type="text" name="lastname" id="lastname" autocomplete="family-name" required
+                            placeholder="Doe">
                     </div>
                     <div>
-                        <label for="phone">Phone Number</label>
-                        <input type="number" name="phone" id="phone">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" name="phone" id="phone" placeholder="123456789">
                     </div>
-                
+
+                    <div>
+                        <label for="email">Email Address *</label>
+                        <input type="email" name="email" id="email" autocomplete="email" required
+                            placeholder="example@mail.com">
+
+                    </div>
+
 
 
 
@@ -81,28 +91,118 @@
                 <fieldset>
                     <legend>Organization information</legend>
 
-                        <div>
-                        <label for="orgnaization">Organization Name</label>
-                        <input type="text" name="organization" id="organization">
+                    <div>
+                        <label for="orgnaization">Organization Name *</label>
+                        <input type="text" name="organization" id="organization" required
+                            autocomplete="organization-title">
                     </div>
                     <div>
-                        <label for="membership">Membership Level</label>
-                        <select name="membership" id="membership">
+                        <label for="membership">Membership Level *</label>
+                        <select name="membership" id="membership" required>
                             <option value="Gold">Gold</option>
                             <option value="Silver">Silver</option>
                             <option value="Bronze">Bronze</option>
                             <option value="Free">Free</option>
+                        </select>
 
                     </div>
+                    <div>
+                        <label for="organization-descrtiption"> Organization Description</label>
+                        <textarea name="organization-description" id="organization-description"></textarea>
+                    </div>
                 </fieldset>
-                <input type="hidden" name="timestamp">
+                <input type="hidden" name="timestamp" id="timestamp">
 
-                <button type="submit">Submit</button>
+                <button type="submit" class="submit-button">Submit</button>
 
-                
+
             </form>
         </section>
         <section id="member-level-section">
+            <h2>Member Level</h2>
+
+            <div class="membership-container">
+
+
+                <div>
+                    <h3>Gold Membership Level</h3>
+                    <button popovertarget="gold-modal">LEARN MORE</button>
+                    <dialog id="gold-modal" popover>
+                        <button class="close-button-modal" popovertarget="gold-modal"
+                            popovertargetaction="hide">X</button>
+                        <h3>Gold Membership Level</h3>
+                        <hr>
+                        <p>Benefits</p>
+                        <ul>
+                            <li>Networking with local businesses</li>
+                            <li>Access to exclusive events</li>
+                            <li>Mentorship opportunities</li>
+                            <li>Prominent promotion in Chamber publications</li>
+                            <li>Direct access to Chamber leadership</li>
+                        </ul>
+                        <p>Cost</p>
+                        <p>Annual Fee: $500</p>
+                    </dialog>
+                </div>
+                <div>
+                    <h3>Silver Membership Level</h3>
+                    <button popovertarget="silver-modal">LEARN MORE</button>
+                    <dialog id="silver-modal" popover>
+                        <button class="close-button-modal" popovertarget="silver-modal"
+                            popovertargetaction="hide">X</button>
+                        <h3>Silver Membership Level</h3>
+                        <hr>
+                        <p>Benefits</p>
+                        <ul>
+                            <li>Networking with local businesses</li>
+                            <li>Access to general and featured Chamber events</li>
+                            <li>Mentorship opportunities</li>
+                            <li>Standard promotion in Chamber publications and website spotlights</li>
+                            <li>Discounts on training workshops and seminars</li>
+                        </ul>
+                        <p>Cost</p>
+                        <p>Annual Fee: $300</p>
+                    </dialog>
+                </div>
+                <div>
+                    <h3>Bronze Membership Level</h3>
+                    <button popovertarget="bronze-modal">LEARN MORE</button>
+                    <dialog id="bronze-modal" popover>
+                        <button class="close-button-modal" popovertarget="bronze-modal"
+                            popovertargetaction="hide">X</button>
+                        <h3>Bronze Membership Level</h3>
+                        <hr>
+                        <p>Benefits</p>
+                        <ul>
+                            <li>Networking with local businesses</li>
+                            <li>Access to general Chamber events</li>
+                            <li>Business listing in the online Chamber directory</li>
+                            <li>Monthly Chamber newsletter and local market updates</li>
+                        </ul>
+                        <p>Cost</p>
+                        <p>Annual Fee: $150</p>
+                    </dialog>
+                </div>
+                <div>
+                    <h3>Non profit Membership Level</h3>
+                    <button popovertarget="np-modal">LEARN MORE</button>
+                    <dialog id="np-modal" popover>
+                        <button class="close-button-modal" popovertarget="np-modal"
+                            popovertargetaction="hide">X</button>
+                        <h3>Non profit Membership Level</h3>
+                        <hr>
+                        <p>Benefits</p>
+                        <ul>
+                            <li>Access to public Chamber networking mixers</li>
+                            <li>Basic listing in the community directory</li>
+                            <li>Monthly Chamber newsletter subscription</li>
+                            <li>Access to open community workshops</li>
+                        </ul>
+                        <p>Cost</p>
+                        <p>Annual Fee: $0 (Free)</p>
+                    </dialog>
+                </div>
+            </div>
 
 
         </section>
