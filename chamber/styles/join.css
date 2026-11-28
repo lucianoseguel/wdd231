@@ -48,20 +48,20 @@ form {
     border-radius: 10px;
     gap: 2em;
     align-items: center;
-    max-width: fit-content;
     
 }
 
 
 
 fieldset {
-    display: grid;
-    grid-template-columns: 20% 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 1em;
     padding: 1em;
     border-radius: 10px;
     border: var(--alternative_font_color--) solid 1px;
     width: 100%;
+
 
 }
 
@@ -178,5 +178,4 @@ max-width: 80vw;
 /**------------------------------------------------------------------------------------------------
  **                                         THANK YOU PAGE
  *------------------------------------------------------------------------------------------------**/
-
-
+ 

@@ -62,24 +62,27 @@
             <form action="thankyou.html" method="get" id="main-form">
                 <fieldset>
                     <legend>Personal Information</legend>
-                    
-                        <label for="firstname">First Name </label>
+                    <div>
+                        <label for="firstname">First Name *</label>
                         <input type="text" name="firstname" id="firstname" placeholder="John" autocomplete="given-name"
                             required>
-                    
-                    
-                        <label for="lastname">Last Name </label>
+                    </div>
+                    <div>
+                        <label for="lastname">Last Name *</label>
                         <input type="text" name="lastname" id="lastname" autocomplete="family-name" required
                             placeholder="Doe">
-                    
-                        <label for="phone">Mobile phone </label>
-                        <input type="tel" name="phone" id="phone" placeholder="123456789" required>
-                   
-                        <label for="email">Email </label>
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" name="phone" id="phone" placeholder="123456789">
+                    </div>
+
+                    <div>
+                        <label for="email">Email Address *</label>
                         <input type="email" name="email" id="email" autocomplete="email" required
                             placeholder="example@mail.com">
 
-                  
+                    </div>
 
 
 
@@ -91,7 +94,7 @@
                     <div>
                         <label for="orgnaization">Organization Name *</label>
                         <input type="text" name="organization" id="orgnaization" required
-                            autocomplete="organization-title" pattern="">
+                            autocomplete="organization-title">
                     </div>
                     <div>
                         <label for="membership">Membership Level *</label>
