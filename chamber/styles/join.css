@@ -48,20 +48,20 @@ form {
     border-radius: 10px;
     gap: 2em;
     align-items: center;
+    max-width: 60%;
     
 }
 
 
 
 fieldset {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 30% 1fr;
     gap: 1em;
     padding: 1em;
     border-radius: 10px;
     border: var(--alternative_font_color--) solid 1px;
     width: 100%;
-
 
 }
 
@@ -180,4 +180,3 @@ max-width: 80vw;
  *------------------------------------------------------------------------------------------------**/
 
 
- 
