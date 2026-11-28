@@ -33,7 +33,7 @@
     <link rel="shortcut icon" href="images/mendoza-logo.png" type="image/png">
 
     <script src="scripts/menu.js" defer></script>
-    <script type="module" src="scripts/join.js" defer></script>
+    <script type="module" src="scripts/join.js" ></script>
     <!--  <script src="scripts/directory.js" defer></script>
     <script type="module" src="scripts/weather.js"></script> -->
 
@@ -46,9 +46,9 @@
         <a href="#" id="menu"></a>
         <nav class="navigation">
 
-            <a href="#" class="active">Home</a>
+            <a href="index.html" class="active">Home</a>
             <a href="directory.html">Directory</a>
-            <a href="#">Join</a>
+            <a href="join.html">Join</a>
             <a href="#">Discover</a>
 
 
@@ -64,7 +64,7 @@
                     <legend>Personal Information</legend>
                     <div>
                         <label for="firstname">First Name *</label>
-                        <input type="text" name="firstname" id="name" placeholder="John" autocomplete="given-name"
+                        <input type="text" name="firstname" id="firstname" placeholder="John" autocomplete="given-name"
                             required>
                     </div>
                     <div>
@@ -93,21 +93,22 @@
 
                     <div>
                         <label for="orgnaization">Organization Name *</label>
-                        <input type="text" name="organization" id="organization" required
+                        <input type="text" name="organization" id="orgnaization" required
                             autocomplete="organization-title">
                     </div>
                     <div>
                         <label for="membership">Membership Level *</label>
                         <select name="membership" id="membership" required>
+                            <option value=""> *Select Level*</option>
                             <option value="Gold">Gold</option>
                             <option value="Silver">Silver</option>
                             <option value="Bronze">Bronze</option>
-                            <option value="Free">Free</option>
+                            <option value="Non Profit">Non Profit</option>
                         </select>
 
                     </div>
                     <div>
-                        <label for="organization-descrtiption"> Organization Description</label>
+                        <label for="organization-description"> Organization Description</label>
                         <textarea name="organization-description" id="organization-description"></textarea>
                     </div>
                 </fieldset>
