@@ -11,7 +11,7 @@ function getDataform() {
     const timestamp = myInfo.get('timestamp')
     let newdate = new Date(Number(timestamp))
     let day = newdate.getDate()
-    let month = newdate.getMonth()+1
+    let month = newdate.getMonth() + 1
     let year = newdate.getFullYear()
     let hour = newdate.getHours()
     let minute = newdate.getMinutes()
@@ -22,7 +22,7 @@ function getDataform() {
 
     const formResults = document.getElementById("form-results")
     formResults.innerHTML = `
-    <div    
+    <div>
     <h2>Your Information</h2>
     <p>Name: ${name}</p>
     <p>Last Name: ${lastname}</p>
@@ -31,7 +31,10 @@ function getDataform() {
     <p>Organization Name: ${organization_name}</p>
     <p>Membership: ${membership}</p>
     <p>Description: ${description}</p>
-    <p>Submited at ${formattedDate}</p>`
+    <p>Submited at ${formattedDate}</p>
+    
+    </div>`
+
 
 
 
