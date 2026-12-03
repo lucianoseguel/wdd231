@@ -1,18 +1,16 @@
+#join-main {
 
-
-#join-main{
-
-display: grid;
-grid-template-columns: 1fr 1fr;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 
 
 }
 
-@media (max-width: 600px)  {
-    #join-main{
+@media (max-width: 600px) {
+    #join-main {
 
-display: flex;
-flex-direction: column;
+        display: flex;
+        flex-direction: column;
 
     }
 }
@@ -48,7 +46,7 @@ form {
     border-radius: 10px;
     gap: 2em;
     align-items: center;
-    
+
 }
 
 
@@ -96,13 +94,13 @@ fieldset div textarea {
 }
 
 .submit-button {
-max-width:fit-content ;
-padding: 10px;
-font-size: large;
-border: 0;
-border-radius: 20px;
-margin:  auto;
-cursor: pointer;
+    max-width: fit-content;
+    padding: 10px;
+    font-size: large;
+    border: 0;
+    border-radius: 20px;
+    margin: auto;
+    cursor: pointer;
 
 }
 
@@ -111,34 +109,34 @@ cursor: pointer;
  **                                         MODAL SECTION
  *------------------------------------------------------------------------------------------------**/
 
-#member-level-section{
+#member-level-section {
 
-display: flex;
-flex-direction: column;
-max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
     padding: 2em;
 
 }
 
-#member-level-section > h2{
-text-align: center;
+#member-level-section>h2 {
+    text-align: center;
 
 }
 
 
-.membership-container{
-display: flex;
-flex-direction: column;
-margin: 0 auto;
-gap: 1em;
-animation-name: insidepage;
-animation-duration: 2s;
-animation-direction:normal;
+.membership-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 1em;
+    animation-name: insidepage;
+    animation-duration: 2s;
+    animation-direction: normal;
 
 }
 
 
-.membership-container > div {
+.membership-container>div {
     display: flex;
     flex-direction: column;
     background-color: var(--background_color--);
@@ -146,11 +144,11 @@ animation-direction:normal;
     border-radius: 10px;
     justify-content: center;
     align-items: center;
-    
+
 }
 
 
-.membership-container div > button {
+.membership-container div>button {
 
     background-color: var(--primary_color--);
     border: black solid 0;
@@ -162,16 +160,16 @@ animation-direction:normal;
 
 
 
-dialog{
-padding: 2em;
-max-width: 80vw;
+dialog {
+    padding: 2em;
+    max-width: 80vw;
 }
 
 ::backdrop {
     background: rgb(0 0 0 / 70%);
-  }
+}
 
- .close-button-modal{
+.close-button-modal {
     border: 0;
     font-size: larger;
     background-color: var(--primary_color--);
@@ -182,12 +180,12 @@ max-width: 80vw;
  *---------------------------------------------**/
 
 @keyframes insidepage {
-    0%{
-    opacity: 0;
+    0% {
+        opacity: 0;
     }
 
-    100%{
-    opacity: 1;
+    100% {
+        opacity: 1;
     }
 }
 
@@ -195,23 +193,23 @@ max-width: 80vw;
 /**------------------------------------------------------------------------------------------------
  **                                         THANK YOU PAGE
  *------------------------------------------------------------------------------------------------**/
- 
 
- #form-results{
-justify-content: center;
-background-color: var(--background_color--);
-max-width: 80vw;
-margin: 2em auto 15em;
-padding: 1em;
-border-radius: 20px;
+
+#form-results {
+    justify-content: center;
+    background-color: var(--background_color--);
+    max-width: 80vw;
+    margin: 2em auto 15em;
+    padding: 1em;
+    border-radius: 20px;
 
 }
 
-#form-results div{
+#form-results div {
 
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
 }

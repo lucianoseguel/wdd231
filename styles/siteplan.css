@@ -1,0 +1,162 @@
+
+:root{
+
+/* Fondos */
+--bg-primary: #FAF8F5;
+  --bg-secondary: #EFECE6;
+  --text-primary: #2E241F;
+  --color-primary: #A84A32;
+  --color-secondary: #5A6648;
+  --primary-font--: 'Roboto', sans-serif;
+  --secondary-font--: 'Poppins', sans-serif
+}
+
+*{
+    text-align: center;
+    font-family: var(--primary-font--);
+}
+
+html,body{
+    margin:0;
+}
+
+header{
+    display:grid;
+    flex-direction: column;
+    justify-items: center;
+    background-color: var(--color-primary);
+    color: white;
+    
+}
+
+header div{
+    display: flex;
+    flex-direction: column;
+  
+    max-width: 60vw;
+    margin: auto;
+}
+
+.logo_img{
+    max-width: 60px;
+    margin: auto;
+    
+}
+
+main{
+
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    margin-top: 3em;
+    gap: 3em;
+    
+}
+
+.information-container{
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 30px 35px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 80vw;
+    margin: auto;
+    padding: 2em;
+    
+}
+
+
+
+.information-container h3, .information-container p{
+    text-align: left;
+    color: var(--charcoal-brown);
+}
+
+.information-container h3{
+    font-size: 1.5em;}
+
+.information-container hr{
+    color: var(--medium-jungle);
+    width: 100%;
+    border: 2px solid var(--charcoal-brown);
+    border-radius: 10px;
+}
+
+
+li{
+    text-align: left;
+}
+
+
+.color-schema-container{
+
+    display: flex;
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#poppins-text{
+    font-family: var(--secondary-font--);
+}
+
+.color-schema-container div{
+    padding: 3em;
+    flex-grow: 1;
+}
+
+#color_1{
+    background-color: var(--bg-primary);
+}
+
+
+
+#color_2{
+    background-color:var(--bg-secondary);   
+} 
+
+#color_3{
+    background-color: var(--text-primary);
+    color: var(--bg-secondary);
+}
+
+#color_4{
+    background-color: var(--color-primary);
+}
+
+#color_5{
+    background-color: var(--color-secondary);
+}
+
+.wireframes-container{
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    
+    padding: 3px;
+    align-items:start;
+    margin: auto;
+    gap: 1em;
+    
+    
+}
+
+
+.wireframes-container div{
+
+ display:block;
+  text-align: center;
+  justify-items: center;
+
+    
+}
+
+#mobile-wireframe{
+    width: 30%;
+    
+   
+
+}
+
+#desktop-wireframe{
+    width: 50%;
+    
+}
