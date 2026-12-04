@@ -1,0 +1,58 @@
+@media (max-width: 1024px) {
+    #places-section {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .place-box {
+
+        display: grid;
+        grid-template-areas:
+            "image name"
+            "image address"
+            "image description"
+            "image button";
+
+        max-width: 90vw;
+
+    }
+
+    .place-image {
+        max-width: 300px;
+    }
+
+}
+
+
+
+@media (max-width: 767px) {
+    .place-box {
+
+        grid-template-areas:
+            "name"
+            "image"
+            "address"
+            "description"
+            "button";
+        padding: 0;
+
+        max-width: 90vw;
+
+    }
+
+    .place-name {
+        padding: 0;
+    }
+
+    .place-image {
+        border-radius: 0;
+
+    }
+
+    .place-box button {
+
+        margin-bottom: 2em;
+    }
+
+}

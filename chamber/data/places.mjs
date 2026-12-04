@@ -39,12 +39,12 @@ export const places = [
     "name": "Del Plata Books & Records",
     "address": "1155 9 de Julio St, Mendoza City",
     "description": "Catalog of general literature, Cuyo authors, technical books, and vinyl records with weekly cultural events.",
-    "image": "images/discover/del-plata-books-records.webp"
+    "image": "images/discover/Del Plata Books & Records.webp"
   },
   {
     "name": "Andean Vision Optical",
     "address": "612 San Martín St, Godoy Cruz, Mendoza",
     "description": "Optical center offering contact lenses, prescription eyewear, high-altitude UV protection, and personalized advice.",
-    "image": "images/discover/andean-vision-optical.webp"
+    "image": "images/discover/Andean Vision Optical.webp"
   }
 ]

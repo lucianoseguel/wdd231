@@ -1,6 +1,14 @@
+let lastmod = document.getElementById('lastModified')
+
+lastmod.textContent = `Last Modified: ${document.lastModified}`
+
+
+
+
 const api_url = `https://api.openweathermap.org/data/2.5/weather?lat=${-32.879224279266964}&lon=${-68.85499061792237}&appid=7e5264c85d87ee2dd099784fc2453ba1&units=metric`
 
 const nextdays_url = `https://api.openweathermap.org/data/2.5/forecast?lat=${-32.879224279266964}&lon=${-68.85499061792237}&appid=7e5264c85d87ee2dd099784fc2453ba1&units=metric`
+
 
 
 
@@ -190,3 +198,5 @@ async function main() {
 
 
 main()
+
+

@@ -1,43 +1,103 @@
-
-#places-section{
+#places-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
     max-width: 80wv;
     justify-items: center;
     margin: auto;
+    padding: 3em;
+    gap: 2em;
 
 }
 
 
-.place-box{
+.place-box {
 
     display: grid;
-    grid-template-areas: 
-    "name"
-    "image"
-    "address"
-    "description";
+    grid-template-areas:
+        "image name"
+        "image address"
+        "image description"
+        "image button";
 
-justify-items: center;    
-width: 40vw;
+    justify-items: center;
+    max-width: 50vw;
+    background-color: var(--background_color--);
+    padding: 1em;
+    border-radius: 10px;
+    justify-items: center;
+    align-items: center;
+    gap: 0;
+    height: auto;
+
 }
 
-.place-name{
+.place-name {
 
     grid-area: name;
+    padding: 1em;
+    font-size: x-large;
+    height: min-content;
+
 }
 
 .place-address {
 
     grid-area: address;
+    padding: 1em;
+    height: min-content;
+
 }
 
 .place-description {
 
     grid-area: description;
+    padding: 1em;
+    height: min-content;
+    font-size: large;
+
+
 
 }
 
-.place-image { 
+.place-image {
     grid-area: image;
+    width: 350px;
+    border-radius: 20px;
+
+}
+
+.place-box button {
+
+    grid-area: button;
+    padding: 1em;
+    height: min-content;
+    font-size: larger;
+    border: 0;
+    border-radius: 20px;
+    padding: 1em;
+    background-color: var(--primary_color--);
+
+
+}
+
+
+/**------------------------------------------------------------------------
+ *                           LAST DATE SECTION
+ *------------------------------------------------------------------------**/
+
+ #last-time{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+
+}
+
+#last-time p {
+
+    background-color: var(--primary_color--);
+    font-size: x-large;
+    padding: 1em;
+    width: fit-content;
+    border-radius: 20px;
 }
