@@ -27,7 +27,7 @@ const displaycard = () => {
         <p class="place-name"> ${place.name}</p>
         <p class="place-address">Address: ${place.address}</p>
         <p class="place-description">${place.description}</p>
-        <img src="${place.image}" class="place-image" alt="${place.name}">
+        <img src="${place.image}" class="place-image" alt="${place.name}" loading="lazy">
         <button> Learn More </button>
         </div>  
         `
