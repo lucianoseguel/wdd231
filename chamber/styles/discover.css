@@ -18,7 +18,6 @@
         "image description"
         "image button";
 
-    justify-items: center;
     max-width: 50vw;
     background-color: var(--background_color--);
     padding: 1em;
@@ -78,7 +77,6 @@
     font-size: larger;
     border: 0;
     border-radius: 20px;
-    padding: 1em;
     background-color: var(--primary_color--);
 
 
