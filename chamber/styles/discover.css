@@ -1,0 +1,43 @@
+
+#places-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 80wv;
+    justify-items: center;
+    margin: auto;
+
+}
+
+
+.place-box{
+
+    display: grid;
+    grid-template-areas: 
+    "name"
+    "image"
+    "address"
+    "description";
+
+justify-items: center;    
+width: 40vw;
+}
+
+.place-name{
+
+    grid-area: name;
+}
+
+.place-address {
+
+    grid-area: address;
+}
+
+.place-description {
+
+    grid-area: description;
+
+}
+
+.place-image { 
+    grid-area: image;
+}
