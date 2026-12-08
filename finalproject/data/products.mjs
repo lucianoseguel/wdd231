@@ -15,7 +15,7 @@ export const products = [
     category: "Red",
     price: 42000,
     description: "Limited edition single parcel with complex structure, notes of black plum, violet, and spices.",
-    image: "../finalproject/images/products/red-2.webp"
+    image: "../finalproject/images/products/red-3.webp"
 
   },
   {
@@ -24,7 +24,7 @@ export const products = [
     category: "Red",
     price: 23000,
     description: "Structured red with aromas of roasted red pepper, cherry, and subtle smoky notes.",
-    image: "../finalproject/images/products/red-2.webp"
+    image: "../finalproject/images/products/red-1.webp"
 
   },
   {
@@ -33,7 +33,7 @@ export const products = [
     category: "Red",
     price: 29500,
     description: "Fresh and vertical expression with herbal notes, crunchy red fruits, and a mineral finish.",
-    image: "../finalproject/images/products/red-2.webp"
+    image: "../finalproject/images/products/red-1.webp"
 
   },
   {
@@ -42,7 +42,7 @@ export const products = [
     category: "Red",
     price: 27000,
     description: "Seasonal cut that balances the juiciness of Malbec with the tension and color of other reds.",
-    image: "../finalproject/images/products/red-2.webp"
+    image: "../finalproject/images/products/red-3.webp"
 
   },
   {

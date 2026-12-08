@@ -11,6 +11,7 @@ async function experiencecard_display() {
 
 
     const experience_container = document.getElementById('experience-section')
+
     experiences.forEach(experience => {
         experience_container.innerHTML += `
     <div class="experience-card">
@@ -62,15 +63,32 @@ function products_display() {
         white_container.innerHTML += `
             <div class="wine-card">
             <img src="${wine.image}" alt="${wine.name}">
-            <p> ${wine.name} </p>
-            <p> Price: $${wine.price} </p
-            <p> Description: ${wine.description}</p>
+            <p class="wine-name"> ${wine.name} </p>
+            <p class="wine-price"> Price: $${wine.price} </p>
+            <p class="wine-description"> Description: ${wine.description}</p>
             </div>
         
 
 
         `
     })
+
+
+
+    red_wines.forEach(wine => {
+        red_container.innerHTML += `
+            <div class="wine-card">
+            <img src="${wine.image}" alt="${wine.name}">
+            <p class="wine-name"> ${wine.name} </p>
+            <p class="wine-price"> Price: $${wine.price} </p>
+            <p class="wine-description"> Description: ${wine.description}</p>
+            </div>
+        
+
+
+        `
+    })
+
 
 
 

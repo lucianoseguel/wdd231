@@ -168,52 +168,121 @@ align-items: center;
 margin-top: 3em;
 background-color: var(--bg-dark-cava);
 color: var(--bg-primary);
+gap: 2em;
 
 }
 
 #products-section > h2 {
 grid-area: title2;
+text-align: center;
+}
+
+.product-container{
+display: flex;
+flex-direction: column;
+background-color: var(--color-wine);
+justify-items: center;
+align-items: center;
+padding: 2em;
+border-radius: 20px;
 }
 
 
-#products-section div dialog[open] {
-max-width: 70vw;
+.product-container > button {
+font-size: large;
+border: 0;
+border-radius: 10px;
+padding: 5px;
+cursor: pointer;
+background-color: var(--bg-dark-cava);
+color: white;
+
+}
+
+#white-container{
+background-color: var(--color-gold);
+color: var(--text-primary);
+}
+
+
+.product-container  > dialog[popover]:popover-open {
+width: 70vw;
 display: grid;
-grid-template-columns: 1fr 1fr 1fr;
-grid-template-rows: 1fr 1fr;
-height: 50vh;
+padding: 3em;
+grid-template-areas: 
+"close close "
+"wine-card wine-card "
+"wine-card wine-card"
+"wine-card wine-card";
+gap: 1em;
+height: 90vh;
+overflow: scroll;
+background-color: var(--color-gold);
+overflow-x: hidden;
+}
+
+.product-container dialog button{
+grid-area: close;
+padding: 5px;
+border: 0;
+cursor: pointer;
+background-color: var(--color-wine);
+color: white;
+padding: 5px;
+border-radius: 10px;
 }
 
 .wine-card{
-
+    padding: 1em;
+    
+max-width: 50vw;
 display: grid;
+grid-template-columns: 30% 1fr;
+grid-template-rows: auto auto auto;
 grid-template-areas:
+
 "image winename"
 "image wineprice"
 "image description";
-justify-content: center;
+background-color: var(--color-wine);
+justify-items: center;
 align-items: center;
-
+border-radius: 20px;
 
 }
 
 
 .wine-card img{
-max-width: 10%;
-
+max-width: 100%;
+border-radius: 100px;
 grid-area: image;
+height: min-content;
+
 }
 
-.wine-card p:nth-of-type(1){
+.wine-name{
 grid-area: winename;
+margin: 0;
+padding: 5px;
+color: var(--bg-primary);
 }
 
-.wine-card p:nth-of-type(2){
+.wine-price{
 grid-area: wineprice;
+padding: 5px;
+color: var(--bg-primary);
+
+margin: 0;
+
 }
 
-.wine-card p:nth-of-type(3){
+.wine-description{
 grid-area: description;
+padding: 5px;
+color: var(--bg-primary);
+
+margin: 0;
+
 }
 
 
