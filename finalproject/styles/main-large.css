@@ -9,7 +9,7 @@
   --color-wine: #4A1525;       /* Malbec Reserva */
   --color-gold: #B5935B;       /* Oro Barrica */
   --color-terroir: #4E5847;    /* Jarilla & Olivo */
-  --text-primary: #1F1B1A;     /* Carbón de Vid */
+  --text-primary: #1f1b1a;     /* Carbón de Vid */
   
 }
 
@@ -131,6 +131,9 @@ transition: all 0.1s ease-in-out;
 
 
 
+
+
+
 /**--------------------------------------------
  **               Footer
  *---------------------------------------------**/
@@ -140,13 +143,14 @@ footer {
     margin-top: 3em;
     display: flex;
     flex-direction: row;
-    background-color: var(--primary_color--);
+    background-color: var(--bg-dark-cava);
     width: 100%;
     margin: auto;
 }
 
 footer * {
     margin: 0.5em auto;
+    color: var(--bg-primary);
 }
 
 .ico-footer {
