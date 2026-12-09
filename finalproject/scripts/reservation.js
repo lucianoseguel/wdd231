@@ -1,24 +1,24 @@
 
+
 /*Geting reservation information */
 
-function reservation_localstorage () {
+function getting_form_info(){
 
-    window.localStorage.getItem("reservation")
+    const myInfo = new URLSearchParams(window.location.search)
+    let name = myInfo.get("name")
+    let lastname = myInfo.get("lastname")
+    let email = myInfo.get("email")
+    let day_reserve = myInfo.get("day")
+    let experience = myInfo.get("type-experience")
+    let people = myInfo.get("people")
 
-    const button_form = document.getElementById("form-submit-button")
+    console.log(name,lastname,experience,day_reserve)
 
-    button_form.addEventListener("click", () =>{
-
-        let name = document.getElementById("name").value
-        let lastname = document.getElementById("lastname").value
-        let email = document.getElementById("email").value
-        let phone = document.getElementById("phone").value
-        let reservation_day = document.getElementById("day").value
-        let experience = document.getElementById("type-experience").value
-
-        window.localStorage.setItem("reservation", JSON.stringify([name, lastname,email, phone,reservation_day, experience])
-        )
-
-    } )
-
+    
 }
+
+
+
+getting_form_info()
+
+
