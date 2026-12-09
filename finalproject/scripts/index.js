@@ -98,9 +98,21 @@ function products_display() {
 
 
 
+function set_day_today(){
+const day = document.getElementById('day')
+
+day.min = new Date(Date.now()).toLocaleDateString('en-CA');
+
+
+
+
+}
+
+
 function main() {
     experiencecard_display()
     products_display()
+    set_day_today()
 
 }
 

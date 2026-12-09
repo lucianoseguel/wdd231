@@ -44,12 +44,12 @@ animation-duration: 2s;
 font-size: 60px;
 }
 
-#hero-section p, #hero-section button{
+#hero-section p, #hero-section a{
 font-size: 25px;
 margin-top: 10px;
 }
 
-#hero-section button {
+#hero-section a {
 background-color: var(--color-wine);
     border: none;
     padding: 10px 20px;
@@ -59,7 +59,7 @@ background-color: var(--color-wine);
     transition: all 0.2s ease;
 }
 
-#hero-section button:hover{
+#hero-section a:hover{
 background-color: var(--color-gold);
 color: var(--text-primary);
 }
@@ -295,6 +295,82 @@ margin: 0;
 ::backdrop {
     background: rgb(0 0 0 / 70%);
 }
+
+/**================================================================================================
+ *                                         About us and form section
+ *================================================================================================**/
+
+ #about-us-section{
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    max-width: 40vw;
+ }
+
+#reservation-section{
+    padding-top: 2em;
+    padding-bottom: 3em;
+    justify-items: center;
+    width: 100vw;
+    background-color: var(--bg-dark-cava);
+}
+
+#reservation-section h2{
+    color: var(--bg-primary);
+
+}
+
+#reservation-section form{
+display: grid;
+grid-template-columns: 1fr 60%;
+background-color: var(--color-terroir);
+color: white;
+padding: 2em;
+gap: 1em;
+border-radius: 20px;
+max-width: 90vw;
+overflow: hidden;
+
+}
+
+#reservation-section h3{
+
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+
+#reservation-section label{
+    text-align: right;
+    justify-content: right;
+
+
+
+}
+
+
+
+
+#reservation-section button{
+
+    grid-column-start: 1;
+    grid-column-end: 3;
+    max-width: 50%;
+    padding: 5px;
+    justify-self: center;
+    margin-top: 1em;
+
+}
+
+#footer-hr{
+    border: 1px white solid;
+    background-color: var(--bg-dark-cava);
+    width: 80vw;
+    margin: 0;
+}
+
 
 
 /**=======================================================================================================================

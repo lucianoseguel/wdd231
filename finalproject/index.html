@@ -36,6 +36,7 @@
 
     <script src="scripts/menu.js" type="module"></script>
     <script src="scripts/index.js" type="module"></script>
+    <script src="scripts/reservation.js" defer></script>
 
 
 </head>
@@ -50,7 +51,7 @@
             <a href="#" class="active">Home</a>
             <a href="#experience-section">Experiences</a>
             <a href="#products-section">Products</a>
-            <a href="#">Reservation</a>
+            <a href="#reservation-section">Reservation</a>
 
 
         </nav>
@@ -70,7 +71,7 @@
             </div>
             <div>
                 <p> Contact us for more information or to book your reservation.</p>
-                <button>Reserve Now</button>
+                <a href="#reservation-section">Reserve now</a>
             </div>
 
         </section>
@@ -101,18 +102,51 @@
 
         <section id="about-us-section">
             <h2>About Us</h2>
-            
+            <p>In Wine Season, we transform the visit to a Mendocino winery into a symphony of sensations. We invite you
+                to experience Mendoza not only through the palate but through all your senses. Imagine the warm sun over
+                the vineyards, the earthy aroma of the land, and the complex, vibrant taste of our artisanal wines.</p>
+
 
         </section>
         <section id="reservation-section">
-            <form action="reservation.html">
+            <h2>Make a Reservation </h2>
+            <form action="reservation.html" method="get">
+                <h3>Personal Information</h3>
+                <label for="name">First Name:</label>
+                <input type="text" id="name" name="name" required placeholder="John">
+
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" required placeholder="Doe">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="example@email.com">
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required placeholder="123456789">
+                <h3>Reservation day</h3>
+                <label for="day">Reservation day:</label>
+                <input type="date" id="day" name="day" required >
+
+                <label for="type-experience">Experience: </label>
+
+                <select id="type-experience" name="type" required>
+                <option value="">Select a Experience</option>
+                <option value="Harvest and Vintage Lunch"> Harvest and Vintage Lunch</option>
+                <option value="Private Tasting: High Altitude Wines">Private Tasting: High Altitude Wines</option>
+                <option value="Gastronomic Experience: Fire and Vine">Gastronomic Experience: Fire and Vine</option>
+                <option value="Sunset Among Rows">Sunset Among Rows</option>
+                </select>
+
+                <label for="people"> People number:</label>
+                <input type="number" id="people" name="people" required>
+                <button type="submit" id="form-submit-button">Make Reservation</button>
 
             </form>
 
         </section>
+    <hr id="footer-hr">
 
     </main>
-
     <footer>
         <div>
             <p>Temporada de vino</p>
