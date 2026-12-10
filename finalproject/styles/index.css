@@ -147,7 +147,6 @@ border: 0;
 cursor: pointer;
 background-color: var(--color-wine);
 color: white;
-padding: 5px;
 border-radius: 10px;
 
 }
@@ -233,7 +232,6 @@ border: 0;
 cursor: pointer;
 background-color: var(--color-wine);
 color: white;
-padding: 5px;
 border-radius: 10px;
 }
 
