@@ -5,7 +5,7 @@ const db = "https://reservas-restaurante-ce2f3-default-rtdb.firebaseio.com/reser
 
 
 export async function get_reservations(file_url) {
-
+  try{
     const requesturl = file_url
 
     const request = new Request(requesturl)
@@ -23,9 +23,12 @@ export async function get_reservations(file_url) {
     
 
     return reservations
-
+  }catch{
+    console.log("error")
+  }
 
 }
+
 
 export async function set_reservation(reserve) {
   const res = await fetch(db, {
