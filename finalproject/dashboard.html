@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporada de Vino</title>
+
+    <!-- --------------
+    Meta links en el head 
+-------------------->
+
+    <meta name="description"
+        content="Temporada de vino is a winery with a premium restaurant. Enjoy the best tourist experience in Mendoza.">
+    <meta name="author" content="Luciano Seguel">
+    <meta property="og:title" content="Mendoza Chamber of commerce">
+    <meta property="og:description"
+        content="Temporada de vino is a winery with a premium restaurant. Enjoy the best tourist experience in Mendoza.">
+    <meta property="og:url" content="https://www.temporadadevino.com.ar/">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:image" content="https://lucianoseguel.github.io/wdd231/chamber/images/chamber-image.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Temporada de Vino">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wdth,wght@0,75..100,300;1,75..100,300&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main-large.css">
+    <link rel="stylesheet" href="styles/main-base.css">
+    <link rel="stylesheet" href="styles/dashboard.css">
+
+    <link rel="shortcut icon" href="images/alternative-logo.webp" type="image/webp">
+
+    <script src="scripts/menu.js" type="module"></script>
+    <!-- <script src="scripts/index.js" type="module"></script> -->
+    <script  src="scripts/get_reservations.js" type="module"></script>
+    
+
+
+</head>
+
+<body>
+    <header>
+        <img src="images/alternative-logo.webp" alt="Site Logo" width="50" height="50">
+        <span>Temporada de Vino</span>
+        <a href="#" id="menu"></a>
+        <nav class="navigation">
+
+            <a href="#" class="active">Dashboard</a>
+            <a href="index.html">Page</a>
+            
+
+        </nav>
+    </header>
+
+    <main>
+    <section id="filter-section">
+        <h2>All Reserves</h2>
+        <div id="filter-container">
+            <button id="filter-today">Today</button>
+            <button id="filter-all">All reserves</button>
+
+        </div>
+    </section>
+    <section id="all-reserves">
+
+    </section>
+    </main>
+    <footer>
+        <div>
+            <p>Temporada de vino</p>
+            <p>Martinez de Rosas 1450</p>
+            <p>Mendoza Argentina</p>
+
+        </div>
+        <div>
+            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/facebook-ico.webp" alt="facebook" class="ico-footer">
+            </a>
+            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/youtube-ico.webp" alt="Youtube" class="ico-footer">
+            </a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/instagram-ico.webp" alt="Instagram" class="ico-footer">
+            </a>
+        </div>
+
+        <div>
+            <p>WDD231 Class Final Project</p>
+            <p>&copy; <span id="currentyear"></span> | Luciano Seguel | Mendoza, Argentina</p>
+        </div>
+
+        <div>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
